@@ -128,23 +128,33 @@ export function Hero() {
                     property selection and configuration model), biological
                     processes (CFD, biophysics, cellular dynamics)
                   </span>
-                </li>
-                
+                 </li>
+              </ul>
+            </div>
+
             {/* Doctoral Dissertation */}
             <div className="mt-6 bg-gray-50 rounded-lg p-5">
               <h3 className="text-lg font-bold text-gray-900 mb-3">
                 Doctoral Dissertation
               </h3>
 
-              <ul className="space-y-2 text-base text-gray-600 leading-relaxed">
-                <li className="flex items-start">
-                  <span className="text-blue-600 mr-2 mt-1">•</span>
-                  <span>
-                    Title: Computational Model-based Reasoning and Teamwork Interactions in Scaffolded Engineering Modeling and Simulation Projects
-                    Link: https://doi.org/10.25394/PGS.35425318
-                  </span>
-                </li>
-              </ul>
+              <p className="text-base text-gray-600 leading-relaxed">
+                <strong>Title:</strong> Computational Model-Based Reasoning
+                and Teamwork Interactions in Scaffolded Engineering
+                Modeling and Simulation Projects
+              </p>
+
+              <p className="text-base text-gray-600 mt-2">
+                <strong>Link:</strong>{" "}
+                <a
+                  href="https://doi.org/10.25394/PGS.35425318"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:underline break-all"
+                >
+                  https://doi.org/10.25394/PGS.35425318
+                </a>
+              </p>
             </div>
 
             <p className="text-sm text-gray-500 italic mt-4">
