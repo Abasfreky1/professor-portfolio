@@ -129,6 +129,21 @@ export function Hero() {
                     processes (CFD, biophysics, cellular dynamics)
                   </span>
                 </li>
+                
+            {/* Doctoral Dissertation */}
+            <div className="mt-6 bg-gray-50 rounded-lg p-5">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">
+                Doctoral Dissertation
+              </h3>
+
+              <ul className="space-y-2 text-base text-gray-600 leading-relaxed">
+                <li className="flex items-start">
+                  <span className="text-blue-600 mr-2 mt-1">•</span>
+                  <span>
+                    Title: Computational Model-based Reasoning and Teamwork Interactions in Scaffolded Engineering Modeling and Simulation Projects
+                    Link: https://doi.org/10.25394/PGS.35425318
+                  </span>
+                </li>
               </ul>
             </div>
 
